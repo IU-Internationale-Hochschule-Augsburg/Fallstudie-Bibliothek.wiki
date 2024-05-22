@@ -1,9 +1,13 @@
 # Aufgabenverteilung
-* Deadline Prio 1: 06.06
-* Deadline Prio 2:
-* Deadline Prio 3:
-* Deadline Prio 4:
-* Deadline Prio 5:
+## Allgemein
+- Frontend: 
+	* Startseite/Template, bitte kommentieren wo etwas eingefügt werden kann
+	* Einheitliche Tabellen, Buttons, Forms...
+- Backend: 
+	* Datenbankstruktur soweit in Ordnung? 
+	* Server optimieren
+
+
 
 
 ## Process Florian/Tobias
@@ -41,13 +45,12 @@
 	- Delete Member (Prio 2)
 	- Search/Filter (Prio 3)
 
-## Allgemein
-- Frontend: 
-	Startseite/Template steht, bitte kommentieren wo etwas eingefügt werden kann
-	Einheitliche Tabellen, Buttons, Forms...
-- Backend: 
-	Datenbankstruktur soweit in Ordnung? (Issues in Loans umbenennen)
-	Server optimieren
+## Prios
+* Deadline Prio 1: 06.06
+* Deadline Prio 2:
+* Deadline Prio 3:
+* Deadline Prio 4:
+* Deadline Prio 5:
 	 
 ## Sonstiges: 
 	- Login  optimieren (Bsp. Passwort vergessen) (Prio 3)

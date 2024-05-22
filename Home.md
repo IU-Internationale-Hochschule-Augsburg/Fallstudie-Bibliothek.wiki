@@ -6,7 +6,7 @@
 * Deadline Prio 5:
 
 
-## 1. Process Florian/Tobias
+## Process Florian/Tobias
 	- Loan (Prio 1)
 	- Return (Prio 1)
 	- Overview Loan/Return (Prio 1)
@@ -24,7 +24,7 @@
 	
 	
 	
-## 2. Book Julia/Marinela
+## Book Julia/Marinela
 	- Book List / Catalog (Prio 1)
 	- Add Book (Prio 1)
 	- View Book Details (Prio 2)
@@ -33,7 +33,7 @@
 	- Search/Filter (Prio 3)
 	
 
-## 3. Members Angelo/Volodymyr
+## Members Angelo/Volodymyr
 	- Member List (Prio 1)
 	- Add Member (Prio 1)
 	- View Member Details (Prio 2)

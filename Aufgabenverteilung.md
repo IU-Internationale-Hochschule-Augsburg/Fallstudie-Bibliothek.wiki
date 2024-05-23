@@ -52,7 +52,7 @@
 * Deadline Prio 4:
 * Deadline Prio 5:
 	 
-## Sonstiges: 
+## Sonstiges 
 	- Login  optimieren (Bsp. Passwort vergessen) (Prio 3)
 	- Landing Page optimieren (Prio 3)
 	- Settings (Prio 4)

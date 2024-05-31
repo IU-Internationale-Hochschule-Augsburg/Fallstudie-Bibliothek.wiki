@@ -11,11 +11,11 @@
 
 
 ## Process Florian/Tobias
-	- Loan (Prio 1)
-	- Return (Prio 1)
-	- Overview Loan/Return (Prio 1)
-	- Due Date (Overdue) (Prio 2)
-	- Search/Filter (Prio 3)
+	- Loan (Prio 1)⌛⌛
+	- Return (Prio 1)⌛⌛
+	- Overview Loan/Return (Prio 1)⌛
+	- Due Date (Overdue) (Prio 2)⌛
+	- Search/Filter (Prio 3)⌛
 	
 	
 	- Renewal (Prio 3)
@@ -29,21 +29,23 @@
 	
 	
 ## Book Julia/Marinela
-	- Book List / Catalog (Prio 1)
-	- Add Book (Prio 1)
-	- View Book Details (Prio 2)
-	- Manage Book Details (Prio 2)
-	- Delete Book (Prio 2)
-	- Search/Filter (Prio 3)
+        - background template✔
+	- Book List / Catalog (Prio 1)✔
+        - Member List (Prio 1)✔
+	- Add Book (Prio 1)⌛
+	- View Book Details (Prio 2)⌛
+	- Manage Book Details (Prio 2)⌛
+	- Delete Book (Prio 2)⌛
+	- Search/Filter (Prio 3)⌛
 	
 
 ## Members Angelo/Volodymyr
-	- Member List (Prio 1)
-	- Add Member (Prio 1)
-	- View Member Details (Prio 2)
-	- Manage Member Details (Prio 2)
-	- Delete Member (Prio 2)
-	- Search/Filter (Prio 3)
+	- dashboard (Prio 1)⌛⌛⌛
+	- Add Member (Prio 1)⌛⌛
+	- View Member Details (Prio 2)⌛
+	- Manage Member Details (Prio 2)⌛
+	- Delete Member (Prio 2)⌛
+	- Search/Filter (Prio 3)⌛
 
 ## Prios
 * Deadline Prio 1: 06.06

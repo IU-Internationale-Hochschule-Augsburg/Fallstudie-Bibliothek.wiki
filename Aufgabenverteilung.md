@@ -11,8 +11,8 @@
 
 
 ## Process Florian/Tobias
-	- Loan (Prio 1)⌛⌛
-	- Return (Prio 1)⌛⌛
+	- Loan (Prio 1)⌛
+	- Return (Prio 1)⌛
 	- Overview Loan/Return (Prio 1)⌛
 	- Due Date (Overdue) (Prio 2)⌛
 	- Search/Filter (Prio 3)⌛
@@ -29,19 +29,19 @@
 	
 	
 ## Book Julia/Marinela
-        - background template✔
-	- Book List / Catalog (Prio 1)✔
-        - Member List (Prio 1)✔
-	- Add Book (Prio 1)⌛
+    - Background Template (Prio 3) ✅
+	- Book List / Catalog (Prio 1) ✅
+	- Add Book (Prio 1) ✅
 	- View Book Details (Prio 2)⌛
-	- Manage Book Details (Prio 2)⌛
-	- Delete Book (Prio 2)⌛
-	- Search/Filter (Prio 3)⌛
-	
+	- Edit Book Details (Prio 2) ✅
+	- Delete Book (Prio 2) ✅
+	- Search/Filter (Prio 3) ✅
+
 
 ## Members Angelo/Volodymyr
-	- dashboard (Prio 1)⌛⌛⌛
-	- Add Member (Prio 1)⌛⌛
+	- dashboard (Prio 1)⌛
+    - Member List (Prio 1)⌛
+	- Add Member (Prio 1)⌛
 	- View Member Details (Prio 2)⌛
 	- Manage Member Details (Prio 2)⌛
 	- Delete Member (Prio 2)⌛

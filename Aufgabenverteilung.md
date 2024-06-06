@@ -29,7 +29,7 @@
 	
 	
 ## Book Julia/Marinela
-    - Background Template (Prio 3) ✅
+    - Background Template (Prio 1) ✅
 	- Book List / Catalog (Prio 1) ✅
 	- Add Book (Prio 1) ✅
 	- View Book Details (Prio 2)⌛

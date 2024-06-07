@@ -46,6 +46,7 @@
 	- Manage Member Details (Prio 2)⌛
 	- Delete Member (Prio 2)⌛
 	- Search/Filter (Prio 3)⌛
+    - Anforderungen bzw. Issues bearbeiten (Prio 2)⌛
 
 ## Prios
 * Deadline Prio 1: 06.06

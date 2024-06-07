@@ -39,9 +39,9 @@
 
 
 ## Members Angelo/Volodymyr
-	- dashboard (Prio 1)⌛
+	- dashboard (Prio ? - erst mit anderen besprechen und Dashboard Inhlat bestimmen)⌛
     - Member List (Prio 1)⌛
-	- Add Member (Prio 1)⌛
+	- Add Member (Prio 1)✅
 	- View Member Details (Prio 2)⌛
 	- Manage Member Details (Prio 2)⌛
 	- Delete Member (Prio 2)⌛

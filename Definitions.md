@@ -37,3 +37,6 @@ Fine | Ein Mitglied muss ein Bußgeld zahlen, wenn ein Buch nicht innerhalb der 
 * Github
 * Miro
 * Discord
+
+# Sonstiges
+* Liste mit Büchern zum Testen: https://docs.google.com/spreadsheets/d/10kpsX8GgnyizKmgmdi21kQkU1wk0ujpvAH3M0KdQGF4/edit#gid=0

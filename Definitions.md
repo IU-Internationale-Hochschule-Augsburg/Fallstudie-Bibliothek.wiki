@@ -13,15 +13,14 @@ Fine | Ein Mitglied muss ein Bußgeld zahlen, wenn ein Buch nicht innerhalb der 
 
 # Bestandteile
 * Login Seite
-* Landing Page
-* Book Management & Catalog
-* Member Management & List
-* Loan
-* Return
+* Landing Page (Dashboard)
+* Book List, Book Details, Book Search, Edit Book, Delete Book
+* Member List, Member Details. Member Search, Edit Member, Delete Member
+* Loan Book
+* Return Book
 * Renewal
 * Reservation
-* Warning
-* Fine
+
 
 # Programmiersprachen & Frameworks
 ## Backend

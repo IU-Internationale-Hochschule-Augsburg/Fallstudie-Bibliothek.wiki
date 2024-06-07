@@ -26,7 +26,6 @@ Fine | Ein Mitglied muss ein Bußgeld zahlen, wenn ein Buch nicht innerhalb der 
 # Programmiersprachen & Frameworks
 ## Backend
 * PHP
-* (Lavarel)
 * MySQL
 
 ## Frontend

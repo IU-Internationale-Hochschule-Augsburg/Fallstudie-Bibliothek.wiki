@@ -43,6 +43,7 @@
 
 	- Member List (Prio 1)⌛
 	- Add Member (Prio 1)✅
+
 	- Alle Verknüpfungen (Links) anpassen (Prio 2)⌛
 	- View Member Details (Prio 2)⌛
 	- Manage Member Details (Prio 2)✅

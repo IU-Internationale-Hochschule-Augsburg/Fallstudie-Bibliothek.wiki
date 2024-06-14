@@ -44,8 +44,10 @@
 	- Add Member (Prio 1)✅
         - Alle Verknüpfungen (Links) anpassen (Prio 2)⌛
 	- View Member Details (Prio 2)⌛
-	- Manage Member Details (Prio 2)⌛
-	- Delete Member (Prio 2)⌛
+	- Manage Member Details (Prio 2)✅
+- Manage Member Details FrontEnd (Prio 2)⌛
+- Edit Book Details (Prio 2) ✅
+	- Delete Member (Prio 2)✅
 	- Search/Filter (Prio 3)⌛
     - Anforderungen bzw. Issues bearbeiten (Prio 2)⌛
 

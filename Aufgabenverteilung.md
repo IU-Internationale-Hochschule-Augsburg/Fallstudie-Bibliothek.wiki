@@ -41,7 +41,7 @@
 ## Members Angelo/Volodymyr
 	- dashboard (Prio ? - erst mit anderen besprechen und Dashboard Inhlat bestimmen)⌛
 
-	- Member List (Prio 1)⌛
+	- Member List (Prio 1)✅
 	- Add Member (Prio 1)✅
 
 	- Alle Verknüpfungen (Links) anpassen (Prio 2)⌛

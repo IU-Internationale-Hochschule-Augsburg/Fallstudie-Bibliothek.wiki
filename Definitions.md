@@ -3,6 +3,11 @@
 - [ ] Code wurde von Entwickler getestet
 - [ ] Absprache mit betroffenen Teammitgliedern
 
+# Testing
+- Richtige Eingabedaten
+- Falsche Eingabedaten
+-...
+
 
 # Begriffserklärungen
 Begriff| Definition

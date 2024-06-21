@@ -9,10 +9,6 @@ Begriff| Definition
 Member| Member bezeichnet die Kunden der Bibliothek. Ein Member kann Bücher ausleihen und zurückgeben. 
 Loan | Loan bezeichnet den Prozess der Buchausleihe. Ein ausgeliehenes Buch ist "on loan". 
 Loan Period | Die Ausleihfrist beträgt 14 Tage.
-Renewal | Bei einer Verlängerung erhöht sich die Ausleihfrist um 7 Tage.
-Warning | Ein Mitglied wird verwarnt, wenn ein Buch nicht innerhalb der Ausleihfrist zurückgegeben wird. 
-Fine | Ein Mitglied muss ein Bußgeld zahlen, wenn ein Buch nicht innerhalb der Ausleihfrist zurückgegeben wird. 
-
 
 # Bestandteile
 * Login Seite

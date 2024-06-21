@@ -11,11 +11,11 @@
 
 
 ## Process Florian/Tobias
-	- Loan (Prio 1)⌛
-	- Return (Prio 1)⌛
-	- Overview Loan/Return (Prio 1)⌛
-	- Due Date (Overdue) (Prio 2)⌛
-	- Search/Filter (Prio 3)⌛
+	- Loan (Prio 1)✅
+	- Return (Prio 1)✅
+	- Overview Loan/Return (Prio 1)✅
+	- Due Date (Overdue) (Prio 2)✅
+	- Search/Filter (Prio 3)✅
 	
 	
 	- Renewal (Prio 3)
@@ -32,7 +32,7 @@
     - Background Template (Prio 1) ✅
 	- Book List / Catalog (Prio 1) ✅
 	- Add Book (Prio 1) ✅
-	- View Book Details (Prio 2)⌛
+	- View Book Details (Prio 2)✅
 	- Edit Book Details (Prio 2) ✅
 	- Delete Book (Prio 2) ✅
 	- Search/Filter (Prio 3) ✅

@@ -1,4 +1,4 @@
-# Vorlage Done
+# Definition Done
 - [ ] alle Anforderungen aus dem Issue wurden umgesetzt
 - [ ] Code wurde von Entwickler getestet
 - [ ] Absprache mit betroffenen Teammitgliedern

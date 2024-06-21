@@ -16,11 +16,8 @@
 	- Overview Loan/Return (Prio 1)✅
 	- Due Date (Overdue) (Prio 2)✅
 	- Search/Filter (Prio 3)✅
-	
-	
-	- Renewal (Prio 3)
-	- Reservation (Prio 3)
-	- Warning + Fine (Prio 3)
+
+	- Warning (Prio 3)
    
 
 

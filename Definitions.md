@@ -1,3 +1,7 @@
+# Done
+- [ ] (for unchecked checkbox)
+- [x] (for checked checkbox)
+
 # Begriffserklärungen
 Begriff| Definition
 -------- | -------- 

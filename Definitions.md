@@ -1,7 +1,9 @@
 # Definition Done
 - [ ] alle Anforderungen aus dem Issue wurden umgesetzt
 - [ ] Code wurde von Entwickler getestet
+- [ ] Test in Kommentar dokumentieren
 - [ ] Absprache mit betroffenen Teammitgliedern
+
 
 # Testing
 - Richtige Eingabedaten

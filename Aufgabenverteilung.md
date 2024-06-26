@@ -50,12 +50,6 @@
 	- Search/Filter (Prio 3)⌛
 	- Anforderungen bzw. Issues bearbeiten (Prio 3)⌛
 
-## Prios
-* Deadline Prio 1: 06.06
-* Deadline Prio 2:
-* Deadline Prio 3:
-* Deadline Prio 4:
-* Deadline Prio 5:
 	 
 ## Sonstiges 
 	- Login  optimieren (Bsp. Passwort vergessen) (Prio 3)

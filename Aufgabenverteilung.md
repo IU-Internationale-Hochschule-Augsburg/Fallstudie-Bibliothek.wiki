@@ -41,14 +41,15 @@
 	- Member List (Prio 1)✅
 	- Add Member (Prio 1)✅
 
-	- Alle Verknüpfungen (Links) anpassen (Prio 2)⌛
-	- View Member Details (Prio 2)⌛
+	- Alle Verknüpfungen (Links) anpassen (Prio 2)✅
+	- View Member Details (Prio 2)✅
 	- Manage Member Details (Prio 2)✅
-	- Manage Member Details FrontEnd (Prio 2)⌛
+	- Manage Member Details FrontEnd (Prio 2)✅
 	- Delete Member (Prio 2)✅
 
-	- Search/Filter (Prio 3)⌛
-	- Anforderungen bzw. Issues bearbeiten (Prio 3)⌛
+	- Search (Prio 3) ✅
+	- Sortierung (Prio 3)⌛
+	- Anforderungen bzw. Issues bearbeiten (Prio 3)✅
 
 	 
 ## Sonstiges 

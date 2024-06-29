@@ -52,13 +52,15 @@
 	- Anforderungen bzw. Issues bearbeiten (Prio 3)✅
 
 	 
-## Sonstiges 
-	- Login  optimieren (Bsp. Passwort vergessen) (Prio 3)
-	- Landing Page optimieren (Prio 3)
-	- Settings (Prio 4)
-	- Admin (Prio 5)
-	- Fristbeleg  (Prio 5) 
-	- Email Benachrichtigungen (Abgabe Frist, Reservierung, Mahnung) (Prio 5)
-	- Mitgliederantrag (Prio 5)
-	- Mitgliedsausweis (Prio 5)
-	- Etiketten (Prio 5)
+## Poster Backend
+
+	- Entity Relationship Diagramm (Mari)	
+	- Systemarchitektur-Diagramm (Vovo)
+	- Loan Process Darstellung (Tobi)
+	- Inbetriebnahme (Vovo)
+	- Learning (Mari)
+
+
+
+
+

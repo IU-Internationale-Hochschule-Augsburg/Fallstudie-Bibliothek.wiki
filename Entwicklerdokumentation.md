@@ -65,7 +65,7 @@
 ## Für externe Nutzung:
 1) Das Git-Repository von https://github.com/IU-Internationale-Hochschule-Augsburg/Fallstudie-Bibliothek als ZIP Datei herunterladen.
 2) XAMPP von https://www.apachefriends.org/de/index.html herunterladen.
-3) XAMPP auf Laufwerk C:\gemäß den Anweisungen des Installationsprogramms installieren.
+3) XAMPP auf Laufwerk C:\ gemäß den Anweisungen des Installationsprogramms installieren.
 4) Git Repository in C:\xampp\htdocs entpacken.
 5) XAMPP Control Panel mit Administratorrechten ausführen und die Module "Apache" und "MySQL" starten.
 6) Libriofact im Browser unter http://localhost/Fallstudie-Bibliothek-main/Code%20Backend/ öffnen.

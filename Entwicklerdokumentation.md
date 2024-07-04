@@ -49,24 +49,24 @@
 
 
 # 2. Systemarchitektur
+![Systemarchitektur](https://github.com/IU-Internationale-Hochschule-Augsburg/Fallstudie-Bibliothek/assets/129863851/d45f8b97-98ee-4e2e-88ab-ede67b5798b7)
 # 3. Inbetriebnahme
 ## Für Teammitglieder:
 1) Software herunterladen:
-	- VSC from https://code.visualstudio.com/
-	- XAMPP from https://www.apachefriends.org/de/index.html
+	- VSC von https://code.visualstudio.com/
+	- XAMPP von https://www.apachefriends.org/de/index.html
 2) Software gemäß den Anweisungen des Installationsprogramms installieren:
-	- für VCS siecherstellen, dass das Kontrollkästchen "add to PATH" aktiviert ist
+	- für VSC sicherstellen, dass das Kontrollkästchen "add to PATH" aktiviert ist
 	- XAMPP muss im Verzeichnis C:\xampp installiert sein
-3) In VCS Repository aus https://github.com/IU-Internationale-Hochschule-Augsburg/Fallstudie-Bibliothek zum C:\xampp\htdocs klonen.
+3) Klonen Sie das Git-Repository von https://github.com/IU-Internationale-Hochschule-Augsburg/Fallstudie-Bibliothek in das Verzeichnis C:\xampp\htdocs mithilfe von VSC.
 4) XAMPP Control Panel mit Administratorrechten ausführen und die Module "Apache" und "MySQL" starten.
 5) Libriofact im Browser unter http://localhost/Fallstudie-Bibliothek/Code%20Backend/ öffnen und sich mit dem Benutzernamen "extra" und dem Passwort "123" anmelden.
 
-## Für externe user:
-1) Software herunterladen:
-	- XAMPP from https://www.apachefriends.org/de/index.html
-2) Software gemäß den Anweisungen des Installationsprogramms installieren:
-	- XAMPP auf Laufwerk C:\ installieren.
-3) Git Repository in C:\xampp\htdocs entpacken.
-4) XAMPP Control Panel mit Administratorrechten ausführen und die Module "Apache" und "MySQL" starten.
-5) Libriofact im Browser unter http://localhost/Fallstudie-Bibliothek-main/Code%20Backend/ öffnen.
-6) Mit dem Benutzernamen "extra" und dem Passwort "123" anmelden.
+## Für externe Nutzung:
+1) Das Git-Repository von https://github.com/IU-Internationale-Hochschule-Augsburg/Fallstudie-Bibliothek als ZIP Datei herunterladen.
+2) XAMPP von https://www.apachefriends.org/de/index.html herunterladen.
+3) XAMPP auf Laufwerk C:\gemäß den Anweisungen des Installationsprogramms installieren.
+4) Git Repository in C:\xampp\htdocs entpacken.
+5) XAMPP Control Panel mit Administratorrechten ausführen und die Module "Apache" und "MySQL" starten.
+6) Libriofact im Browser unter http://localhost/Fallstudie-Bibliothek-main/Code%20Backend/ öffnen.
+7) Mit dem Benutzernamen "extra" und dem Passwort "123" anmelden. 

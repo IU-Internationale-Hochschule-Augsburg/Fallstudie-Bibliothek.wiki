@@ -59,7 +59,7 @@
 	- XAMPP muss im Verzeichnis C:\xampp installiert sein
 3) In VCS Repository aus https://github.com/IU-Internationale-Hochschule-Augsburg/Fallstudie-Bibliothek zum C:\xampp\htdocs klonen.
 4) XAMPP Control Panel mit Administratorrechten ausführen und die Module "Apache" und "MySQL" starten.
-5) Libriofact im Browser unter http://localhost/Fallstudie-Bibliothek/Code%20Backend/ öffnen und sich mit dem Benutzernamen extra und dem Passwort 123 anmelden.
+5) Libriofact im Browser unter http://localhost/Fallstudie-Bibliothek/Code%20Backend/ öffnen und sich mit dem Benutzernamen "extra" und dem Passwort "123" anmelden.
 
 ## Für externe user:
 1) Software herunterladen:

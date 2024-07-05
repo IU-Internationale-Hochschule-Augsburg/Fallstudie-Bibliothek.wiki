@@ -9,7 +9,11 @@ Aufgabenverteilung:
 * Template für den Hintergrund: Zuordnung der Erstellung des Hintergrund-Templates.
 
 * Regelmäßige Team-Meetings:
-1. Wöchentliche Meetings: Jeden Mittwoch um 20 Uhr.
-2. Zusätzliche Frontend-Meetings: Mindestens ein weiterer Termin pro Woche nur mit dem Frontend-Team.
+Wöchentliche Meetings: Jeden Mittwoch um 20 Uhr.
+Zusätzliche Frontend-Meetings: Mindestens ein weiterer Termin pro Woche nur mit dem Frontend-Team.
 * Aufteilung in kleine Teams:
-1. Bildung von drei kleinen Teams: Aufteilung, um die Fertigstellung der Seiten zu beschleunigen.
+Bildung von drei kleinen Teams: Aufteilung, um die Fertigstellung der Seiten zu beschleunigen.
+
+## Dritte Phase:
+* Abarbeitung aller Issues und abschließen des fünften und sechsten Meilensteines
+* Üben des Vortrages im ganzen Team

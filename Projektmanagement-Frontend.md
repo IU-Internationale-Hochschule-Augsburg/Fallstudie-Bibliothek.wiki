@@ -1,5 +1,3 @@
-# Prototyp Erstellung:
-
 ## Erste Phase: 
 Entwicklung eines Prototyps zur Visualisierung der geplanten Software.
 
@@ -23,4 +21,13 @@ Regelmäßige Updates und Überprüfung des Fortschritts in den Team-Meetings.
 Gemeinsame Vorbereitung und Durchlauf des Vortrags.
 Feedback-Runden zur Verbesserung der Präsentation und Beantwortung möglicher Fragen.
 
------------------------------------------------------------------------------------------------------------------------------------------------
+## Arbeitsprozess:
+* Projektplanung und -überwachung:
+* * Nutzung von Projektmanagement-Tools (Github) zur Nachverfolgung von Aufgaben und Fortschritten.
+* * Erstellung und Anpassung eines Projektboards mit klar definierten Meilensteinen und Deadlines.
+* Kommunikation und Kollaboration:
+Verwendung von Kommunikationsplattformen (z.B., Slack, Microsoft Teams) für den täglichen Austausch und zur Dokumentation von Besprechungsprotokollen und Entscheidungen.
+Qualitätssicherung:
+Regelmäßige Code-Reviews und Implementierung von Unit-Tests und Integrationstests.
+Feedback und Verbesserung:
+Durchführung von Retrospektiven und kontinuierliches Einholen von Feedback zur Verbesserung der Software und der Arbeitsprozesse.

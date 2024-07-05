@@ -15,5 +15,12 @@ Zusätzliche Frontend-Meetings: Mindestens ein weiterer Termin pro Woche nur mit
 Bildung von drei kleinen Teams: Aufteilung, um die Fertigstellung der Seiten zu beschleunigen.
 
 ## Dritte Phase:
-* Abarbeitung aller Issues und abschließen des fünften und sechsten Meilensteines
+* Abarbeitung aller Issues:
+Identifikation und Priorisierung aller offenen Issues.
+Systematische Bearbeitung und Lösung der Issues durch die jeweiligen Verantwortlichen.
+Regelmäßige Updates und Überprüfung des Fortschritts in den Team-Meetings.
 * Üben des Vortrages im ganzen Team
+Gemeinsame Vorbereitung und Durchlauf des Vortrags.
+Feedback-Runden zur Verbesserung der Präsentation und Beantwortung möglicher Fragen.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------

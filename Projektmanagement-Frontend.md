@@ -32,4 +32,4 @@ Verwendung von Kommunikationsplattformen (discord, Github) für den täglichen A
 * Feedback und Verbesserung:
 Durchführung von Retrospektiven und kontinuierliches Einholen von Feedback zur Verbesserung der Software und der Arbeitsprozesse (Miro-Board)
 
--> bessere Qualitätssicherungen (bsp. Unittests, ...)
+-> nächstes Mal: bessere Qualitätssicherungen (bsp. Unittests, ...)

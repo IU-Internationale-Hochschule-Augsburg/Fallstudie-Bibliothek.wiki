@@ -23,11 +23,13 @@ Feedback-Runden zur Verbesserung der Präsentation und Beantwortung möglicher F
 
 ## Arbeitsprozess:
 * Projektplanung und -überwachung:
-* * Nutzung von Projektmanagement-Tools (Github) zur Nachverfolgung von Aufgaben und Fortschritten.
-* * Erstellung und Anpassung eines Projektboards mit klar definierten Meilensteinen und Deadlines.
+Nutzung von Projektmanagement-Tools (Github) zur Nachverfolgung von Aufgaben und Fortschritten.
+Erstellung und Anpassung eines Projektboards mit klar definierten Meilensteinen und Deadlines.
+
 * Kommunikation und Kollaboration:
-Verwendung von Kommunikationsplattformen (z.B., Slack, Microsoft Teams) für den täglichen Austausch und zur Dokumentation von Besprechungsprotokollen und Entscheidungen.
-Qualitätssicherung:
-Regelmäßige Code-Reviews und Implementierung von Unit-Tests und Integrationstests.
-Feedback und Verbesserung:
-Durchführung von Retrospektiven und kontinuierliches Einholen von Feedback zur Verbesserung der Software und der Arbeitsprozesse.
+Verwendung von Kommunikationsplattformen (discord, Github) für den täglichen Austausch und zur Dokumentation von Besprechungsprotokollen und Entscheidungen.
+
+* Feedback und Verbesserung:
+Durchführung von Retrospektiven und kontinuierliches Einholen von Feedback zur Verbesserung der Software und der Arbeitsprozesse (Miro-Board)
+
+-> bessere Qualitätssicherungen (bsp. Unittests, ...)

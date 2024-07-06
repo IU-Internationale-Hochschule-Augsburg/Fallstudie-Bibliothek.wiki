@@ -89,7 +89,7 @@ Im Wiki sind alle wichtigen Informationen zur Entwicklung der Software dokumenti
 * Gute Absprache in den Sub-Teams
 * Regelmäßige Meetings
 
-# Erkenntnisse, Erfolgsfaktoren und Herausforderungen für das Frontend-Projektmanagement
+# Projektmanagement Frontend
 ## Erste Phase:
 * Funktionale Einrichtung:
 1. GitHub mit Visual Studio verbinden: Eine einheitliche Versionskontrolle und Code-Verwaltung erleichtert die Zusammenarbeit und hält den Code synchron.

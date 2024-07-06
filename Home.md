@@ -96,7 +96,7 @@ Im Wiki sind alle wichtigen Informationen zur Entwicklung der Software dokumenti
 2. XAMPP installieren: Stellt sicher, dass PHP lokal auf allen Entwicklerrechnern läuft, was für die Entwicklung und das Testen unerlässlich ist.
 3. Aktualität von Visual Studio Code sicherstellen: Regelmäßige Updates sorgen dafür, dass alle Teammitglieder die neuesten Features und Sicherheitsupdates nutzen.
 
-## Erstellung eines Prototyps:
+* Erstellung eines Prototyps:
 4. Prototyp-Entwicklung: Ein interaktiver Prototyp bietet eine frühe Möglichkeit zur Visualisierung der geplanten Software und ermöglicht wertvolles Feedback.
 5. Zuordnung des Hintergrund-Templates: Eine konsistente visuelle Grundlage schafft ein einheitliches Erscheinungsbild und erleichtert die Weiterentwicklung.
 

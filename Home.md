@@ -1,4 +1,4 @@
-# General Projektmanagement 
+# Projektmanagement 
 ## Wichtige Schritte
 - Einteilung in Backend & Frontend
 - Regelmäßige Meetings im ganzen Projekt-Team (Mittwoch 20 Uhr, Vorlesung)
@@ -45,6 +45,49 @@
 ### Wiki
 Im Wiki sind alle wichtigen Informationen zur Entwicklung der Software dokumentiert. Das Wiki dient zur einfachen Übersicht der Bestandteile der Software und bereits getroffenen Entscheidungen
 # Projektmanagement Backend
+## Arbeitsphasen
+### Erste Phase:
+- Auswahl der Programmiersprachen (PHP & MySQL)
+- Einarbeitung in die Programmiersprachen (Tutorials & ChatGPT)
+- Erstellung der Datenbankstruktur
+
+### Zweite Phase
+- Installation von Xampp um die Software auf allen Geräten laufen zu lassen
+- Auswahl eines Anbieters zum Hosten der Datenbank (freesqldatabase.com)
+- Anlegen der ersten Datenbank Tabellen
+- Erste & testweise Programmierung einzelner Vorgänge
+
+### Dritte Phase
+- Aufgabenverteilung: Login, Booklist & Bookmanagement (Marinela), Loan, Return, Overdue (Tobias), Dashboard, Memberlist & Membermanagement (Volodymyr)
+- Prokuktive Programmierung der einzelnen Vorgänge
+- Enge Zusammenarbeit mit dem Frontend Team (Sub-Teams) zur effizienteren Software Entwicklung
+
+### Vierte Phase
+- Stetige Verbesserung der Software
+- Fertigstellung der einzelnen Bestandteile
+- Vorbereitung auf den Vortrag
+
+## Erkenntnisse
+### Ziele 
+* Funktionierende Software
+* Effektive Zusammenarbeit
+* Gute zeitliche Organisation
+* Einhaltung der Milestones & Termine
+* Neue Programmiersprachen anwenden
+
+### Herausforderungen
+* Kommunikation
+* Neue Programmiersprachen lernen
+* System zum laufen bringen (Xampp)
+* Konsequente Nutzung von Github
+* Viele Anforderungen
+
+### Erfolgsfaktoren
+* Klare Aufgabenverteilung
+* Gute Anforderungsformulierung
+* ChatGPT & Tutorials
+* Gute Absprache in den Sub-Teams
+* Regelmäßige Meetings
 
 # Projektmanagement Frontend
 ## Erste Phase: 

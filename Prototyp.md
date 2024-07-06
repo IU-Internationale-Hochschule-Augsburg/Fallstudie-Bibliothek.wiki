@@ -43,7 +43,7 @@
 
 # User Story Prototyp
 
-image
+<img width="393" alt="343775203-63c037fd-590f-4f87-93b0-155e27a41bae" src="https://github.com/IU-Internationale-Hochschule-Augsburg/Fallstudie-Bibliothek/assets/130467513/d56e9df6-96b5-4882-8591-f879bb3a9046">
 
 
 

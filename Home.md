@@ -1,5 +1,49 @@
 # General Projektmanagement 
-
+## Wichtige Schritte
+- Einteilung in Backend & Frontend
+- Regelmäßige Meetings im ganzen Projekt-Team (Mittwoch 20 Uhr, Vorlesung)
+- Formulierung der Issues
+- Aufteilung in Sub-Teams (1 Backend + 1 Frontend, siehe Aufgabenverteilung)
+- Verteilung der Issues
+## Github
+### Issues
+- Die Issues bilden den vollständigen Anforderungskatalog der Software und dienen der Nachverfolgung der Softwareentwicklung
+- Labels: Activity, BE, Book List, Book, Bug, Documentation, Duplicate, Essential, FE, Member List, Member, not planned, Optional, Prio 1, Prio 2, Prio 3, Randbedingung, User, Wont Fix
+- Anlegen von Issues zu jeder Anforderung an die Software und jeder Aufgabe die von einem Teammitglied bearbeitet werden muss
+- Jedes Issue wird passend gelabelt, dem Projektboard und einem Milestone hinzugefügt
+- Jedes Issue wird einem oder mehreren Teammitgliedern zur Bearbeitung zugewiesen.
+### Milestones
+#### Milestone 1 
+- Organisation & Teameinteilung
+- Due Date: 19.04.2024
+#### Milestone 2
+- Protoypen Erstellen & Einarbeitung in die Programmiersprachen
+- Due Date: 03.05.2024
+#### Milestone 3
+- Datenbank anlegen & Background Template & Erste Seiten erstellen
+- Due Date: 17.05.2024
+#### Milestone 4
+- Grundbausteine programmieren (Dashboard, Books, Members, Loans, Overdue)
+- Due Date: 19.06.2024
+#### Milestone 5
+- Alle Teile der Software verbessern und fertigstellen
+- 06.07.2024
+#### Milestone 6
+- Vortragsrelevante Aufgaben & Anforderungen
+- 10.07.2024
+### Kanban-Board
+#### Backlog
+- Alle Issues, die noch bearbeitet werden müssen
+#### Sprint
+- Alle Issues, die bis zur nächsten *Vorlesung* bearbeitet werden müssen
+#### In Progress
+- Alle Issues, die in Bearbeitung sind
+#### Done - Review
+- Alle Issues, die in dem aktuellen Sprint bearbeitet wurden und reviewed werden müsssen
+#### Archive
+- Alle erledigten Issues
+### Wiki
+Im Wiki sind alle wichtigen Informationen zur Entwicklung der Software dokumentiert. Das Wiki dient zur einfachen Übersicht der Bestandteile der Software und bereits getroffenen Entscheidungen
 # Projektmanagement Backend
 
 # Projektmanagement Frontend

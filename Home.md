@@ -125,22 +125,12 @@ Im Wiki sind alle wichtigen Informationen zur Entwicklung der Software dokumenti
 * Neue Programmiersprachen anwenden
 
 ### Herausforderungen
-* Kommunikation
-* Neue Programmiersprachen lernen 
-* Konsequente Nutzung von Github
-----------------------------------
 * Einheitliche Benutzung des Hintergrundtemplates
 * Gemeinsame Nutzung des Java Skripts und Css Dokuments
 * Commiten des geänderten Codes mit nachvollziebaren Stichpunkten
 * Testen des geänderten Codes/Features auf Funktionalität
 
 ### Erfolgsfaktoren
-* Klare Aufgabenverteilung
-* Gute Anforderungsformulierung
-* ChatGPT & Tutorials
-* Gute Absprache in den Sub-Teams
-* Regelmäßige Meetings
----------------------------------
 * Einheitliche Templates: Konsistentes Design.
 * Gemeinsame JS & CSS: Einheitliches Verhalten und Stil.
 * Nachvollziehbare Commits: Klare Änderungen und bessere Zusammenarbeit.

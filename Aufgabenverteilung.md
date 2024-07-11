@@ -48,7 +48,6 @@
 	- Delete Member (Prio 2)✅
 
 	- Search (Prio 3) ✅
-	- Sortierung (Prio 3)⌛
 	- Anforderungen bzw. Issues bearbeiten (Prio 3)✅
 
 	 

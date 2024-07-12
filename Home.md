@@ -122,9 +122,9 @@ Im Wiki sind alle wichtigen Informationen zur Entwicklung der Software dokumenti
 * Effektive Zusammenarbeit
 * Gute zeitliche Organisation
 * Einhaltung der Milestones & Termine
-* Neue Programmiersprachen anwenden
 
 ### Herausforderungen
+* Kommunikation
 * Einheitliche Benutzung des Hintergrundtemplates
 * Gemeinsame Nutzung des Java Skripts und Css Dokuments
 * Commiten des geänderten Codes mit nachvollziebaren Stichpunkten

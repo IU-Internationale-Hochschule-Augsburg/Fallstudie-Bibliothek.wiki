@@ -117,7 +117,7 @@ Im Wiki sind alle wichtigen Informationen zur Entwicklung der Software dokumenti
 13. Gemeinsame Vorbereitung und Durchlauf: Vorbereitung und Übung des Vortrags stärken das Teamgefühl und bereiten auf die Präsentation vor.
 14. Feedback-Runden: Verbessern die Qualität des Vortrags und klären offene Fragen.
 
-## Erkenntnisse (Wie bei Backend)
+## Erkenntnisse/Ziele (Wie bei Backend)
 * Funktionierende Software
 * Effektive Zusammenarbeit
 * Gute zeitliche Organisation
